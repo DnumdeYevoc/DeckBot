@@ -15,7 +15,7 @@ DeckBot aims to remove the hassle of shuffling, dealing, and sorting UNO cards b
 This was our final design project for our first term of Mechatronics Engineering at the University of Waterloo.
 
 ## Demo Video
-[![Watch the video](https://img.youtube.com/vi/1-4p9YdshgI/hqdefault.jpg)](https://www.youtube.com/embed/1-4p9YdshgI)
+[![Watch the video](https://img.youtube.com/vi/fXX17nkBekc/hqdefault.jpg)](https://www.youtube.com/embed/fXX17nkBekc)
 
 ## Key Features
 - Shuffling
